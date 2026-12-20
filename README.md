@@ -56,7 +56,7 @@ Unity 게임 화면:
 1. 수업 Unity 프로젝트(BlazePose 장면, Mixamo 캐릭터)의 `Assets/Editor/`에 `unity/WinterDemoCapture.cs`를 넣습니다.
 2. 메뉴 `Tools → Winter Demo Capture`를 실행하면 `results/demo/unity/`에 캐릭터 영상이 저장됩니다.
 3. `python scripts/make_demo.py`로 경기장 배경(`data/backgrounds/`), 예측 표시, 입력 영상(얼굴 흐림)을 합성합니다.
-   이 단계는 직접 촬영한 테스트 영상이 필요하며, 데모 영상은 E-class에만 제출합니다.
+   이 단계는 직접 촬영한 테스트 영상이 필요합니다.
 
 게임 규칙: 프레임마다 직전 30프레임으로 예측하고, 최근 15프레임의 확률을 평균 내서 확신도가 0.5 이상일 때만 배경을 바꿉니다.
 
