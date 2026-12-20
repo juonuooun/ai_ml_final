@@ -21,8 +21,8 @@
 Python 3.10
 
 ```bash
-git clone <이 저장소 주소>
-cd <저장소 폴더>
+git clone https://github.com/juonuooun/ai_ml_final.git
+cd ai_ml_final
 python -m venv .venv && source .venv/bin/activate      # 또는: conda env create -f environment.yml
 pip install -r requirements.txt
 ```
