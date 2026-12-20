@@ -1,0 +1,23 @@
+{
+  "window_acc_mean": 0.6677,
+  "window_acc_std": 0.0084,
+  "video_acc_mean": 0.7153,
+  "video_acc_std": 0.0196,
+  "per_seed": [
+    {
+      "seed": 0,
+      "window_acc": 0.6567,
+      "video_acc": 0.6875
+    },
+    {
+      "seed": 1,
+      "window_acc": 0.6772,
+      "video_acc": 0.7292
+    },
+    {
+      "seed": 2,
+      "window_acc": 0.6693,
+      "video_acc": 0.7292
+    }
+  ]
+}

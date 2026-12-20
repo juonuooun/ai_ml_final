@@ -1,0 +1,18 @@
+{
+  "model": "cnn",
+  "split": "val",
+  "windows": 84,
+  "videos": 10,
+  "window_acc": 0.774,
+  "video_acc": 0.9,
+  "per_class_window_acc": {
+    "Alpine_Skiing": 1.0,
+    "Cross_Country_Skiing": 0.6,
+    "Curling": 1.0,
+    "Figure_Skating": 1.0,
+    "Ice_Hockey": 1.0,
+    "Ski_Jumping": 1.0,
+    "Snowboarding": 0.0,
+    "Speed_Skating": 1.0
+  }
+}

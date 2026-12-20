@@ -1,0 +1,10 @@
+name: ai_ml_winter
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - cairo
+  - pip:
+      - -r requirements.txt

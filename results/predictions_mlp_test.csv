@@ -1,0 +1,17 @@
+video,true,pred,confidence,windows,window_acc
+Alpine_Skiing_test_01,Alpine_Skiing,Figure_Skating,0.706,14,0.0
+Alpine_Skiing_test_02,Alpine_Skiing,Snowboarding,0.821,15,0.0
+Cross_Country_Skiing_test_01,Cross_Country_Skiing,Figure_Skating,0.958,24,0.0
+Cross_Country_Skiing_test_02,Cross_Country_Skiing,Snowboarding,0.684,17,0.0
+Curling_test_01,Curling,Figure_Skating,0.762,20,0.0
+Curling_test_02,Curling,Snowboarding,0.78,18,0.0
+Figure_Skating_test_01,Figure_Skating,Figure_Skating,0.846,15,0.8
+Figure_Skating_test_02,Figure_Skating,Figure_Skating,0.853,20,0.85
+Ice_Hockey_test_01,Ice_Hockey,Figure_Skating,0.757,14,0.0
+Ice_Hockey_test_02,Ice_Hockey,Figure_Skating,0.755,14,0.0
+Ski_Jumping_test_01,Ski_Jumping,Cross_Country_Skiing,0.364,13,0.0
+Ski_Jumping_test_02,Ski_Jumping,Ski_Jumping,0.501,13,0.538
+Snowboarding_test_01,Snowboarding,Snowboarding,0.901,13,0.923
+Snowboarding_test_02,Snowboarding,Figure_Skating,0.54,20,0.05
+Speed_Skating_test_01,Speed_Skating,Cross_Country_Skiing,0.429,27,0.0
+Speed_Skating_test_02,Speed_Skating,Ski_Jumping,0.66,20,0.0

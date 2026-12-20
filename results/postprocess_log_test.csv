@@ -1,0 +1,17 @@
+label,name,frames,undetected,long_gap_frames,outlier_pct,filled_pct
+Alpine_Skiing,Alpine_Skiing_test_01,228,1,0,0.13,0.57
+Alpine_Skiing,Alpine_Skiing_test_02,247,0,0,0.12,0.49
+Cross_Country_Skiing,Cross_Country_Skiing_test_01,376,0,0,0.03,0.31
+Cross_Country_Skiing,Cross_Country_Skiing_test_02,278,0,0,0.0,0.78
+Curling,Curling_test_01,319,0,0,0.0,0.38
+Curling,Curling_test_02,294,0,0,0.39,1.15
+Figure_Skating,Figure_Skating_test_01,247,0,0,0.87,0.83
+Figure_Skating,Figure_Skating_test_02,315,0,0,0.29,0.2
+Ice_Hockey,Ice_Hockey_test_01,238,0,0,0.67,0.8
+Ice_Hockey,Ice_Hockey_test_02,238,0,0,0.39,0.55
+Ski_Jumping,Ski_Jumping_test_01,221,0,0,0.51,1.78
+Ski_Jumping,Ski_Jumping_test_02,213,0,0,1.89,2.39
+Snowboarding,Snowboarding_test_01,213,0,0,0.3,0.17
+Snowboarding,Snowboarding_test_02,318,1,0,0.22,0.76
+Speed_Skating,Speed_Skating_test_01,424,1,0,0.07,1.41
+Speed_Skating,Speed_Skating_test_02,329,0,0,0.43,0.32

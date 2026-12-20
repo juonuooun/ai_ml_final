@@ -1,0 +1,359 @@
+{
+  "ski_jumping_01": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/BDpxSLv89Y8",
+    "group": "BDpxSLv89Y8",
+    "start": 3.6,
+    "end": 5.3
+  },
+  "ski_jumping_02": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/__Dsw4aJ5ZI",
+    "group": "__Dsw4aJ5ZI",
+    "start": 0.3,
+    "end": 8.0
+  },
+  "ski_jumping_03": {
+    "label": "Ski_Jumping",
+    "url": "https://youtube.com/shorts/zTzQP3_uhLM",
+    "group": "zTzQP3_uhLM",
+    "start": 2.9,
+    "end": 5.5
+  },
+  "ski_jumping_04": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/lugrg--5_iI",
+    "group": "lugrg--5_iI",
+    "start": 0.7,
+    "end": 12.8
+  },
+  "ski_jumping_05": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/lugrg--5_iI",
+    "group": "lugrg--5_iI",
+    "start": 0.0,
+    "end": 5.7
+  },
+  "ski_jumping_06": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/Gw7R8vpku3A",
+    "group": "Gw7R8vpku3A",
+    "start": 2.4,
+    "end": 4.0
+  },
+  "Alpine_Skiing_01": {
+    "label": "Alpine_Skiing",
+    "url": "https://youtube.com/shorts/iYdidyqPrOM",
+    "group": "iYdidyqPrOM",
+    "start": 0.0,
+    "end": 7.7
+  },
+  "Alpine_Skiing_02": {
+    "label": "Alpine_Skiing",
+    "url": "https://youtu.be/HS-AOjkSqRc",
+    "group": "HS-AOjkSqRc",
+    "start": 0.0,
+    "end": 11.7
+  },
+  "Alpine_Skiing_03": {
+    "label": "Alpine_Skiing",
+    "url": "https://youtube.com/shorts/dmVclWJDIdI",
+    "group": "dmVclWJDIdI",
+    "start": 0.0,
+    "end": 4.0
+  },
+  "Alpine_Skiing_04": {
+    "label": "Alpine_Skiing",
+    "url": "https://youtu.be/ZdLMbIJK_2Q",
+    "group": "ZdLMbIJK_2Q",
+    "start": 0.0,
+    "end": 8.6
+  },
+  "Alpine_Skiing_05": {
+    "label": "Alpine_Skiing",
+    "url": "https://youtu.be/ueqRYlPcDz0",
+    "group": "ueqRYlPcDz0",
+    "start": 0.7,
+    "end": 4.8
+  },
+  "Alpine_Skiing_06": {
+    "label": "Alpine_Skiing",
+    "url": "https://youtu.be/S92UdBexUX4",
+    "group": "S92UdBexUX4",
+    "start": 0.0,
+    "end": 5.8
+  },
+  "Snowboarding_01": {
+    "label": "Snowboarding",
+    "url": "https://youtube.com/shorts/L73qQwubPbY",
+    "group": "L73qQwubPbY",
+    "start": 0.0,
+    "end": 7.1
+  },
+  "Snowboarding_02": {
+    "label": "Snowboarding",
+    "url": "https://youtube.com/shorts/9dB3Qp6Q8n4",
+    "group": "9dB3Qp6Q8n4",
+    "start": 6.8,
+    "end": 12.5
+  },
+  "Snowboarding_03": {
+    "label": "Snowboarding",
+    "url": "https://youtube.com/shorts/f8YNmVXPN5w",
+    "group": "f8YNmVXPN5w",
+    "start": 0.0,
+    "end": 10.0
+  },
+  "Snowboarding_04": {
+    "label": "Snowboarding",
+    "url": "https://youtube.com/shorts/JwhkisUK6b8",
+    "group": "JwhkisUK6b8",
+    "start": 0.0,
+    "end": 16.3
+  },
+  "Snowboarding_05": {
+    "label": "Snowboarding",
+    "url": "https://youtube.com/shorts/thWiywCPDas",
+    "group": "thWiywCPDas",
+    "start": 0.0,
+    "end": 8.5
+  },
+  "Snowboarding_06": {
+    "label": "Snowboarding",
+    "url": "https://youtube.com/shorts/RnRrIzXbsYU",
+    "group": "RnRrIzXbsYU",
+    "start": 0.0,
+    "end": 23.8
+  },
+  "Speed_Skating_01": {
+    "label": "Speed_Skating",
+    "url": "https://youtube.com/shorts/ByLdwq7IGy8",
+    "group": "ByLdwq7IGy8",
+    "start": 0.2,
+    "end": 4.7
+  },
+  "Speed_Skating_02": {
+    "label": "Speed_Skating",
+    "url": "https://youtu.be/RclRy_eSzVg",
+    "group": "RclRy_eSzVg",
+    "start": 0.0,
+    "end": 8.9
+  },
+  "Speed_Skating_03": {
+    "label": "Speed_Skating",
+    "url": "https://youtu.be/Kt_Bb10FBKI",
+    "group": "Kt_Bb10FBKI",
+    "start": 0.0,
+    "end": 7.4
+  },
+  "Speed_Skating_04": {
+    "label": "Speed_Skating",
+    "url": "https://youtu.be/ty-8PwsFc14",
+    "group": "ty-8PwsFc14",
+    "start": 0.0,
+    "end": 8.6
+  },
+  "Speed_Skating_05": {
+    "label": "Speed_Skating",
+    "url": "https://youtu.be/AVn1lXjHTQw",
+    "group": "AVn1lXjHTQw",
+    "start": 0.0,
+    "end": 14.8
+  },
+  "Speed_Skating_06": {
+    "label": "Speed_Skating",
+    "url": "https://youtube.com/shorts/zQf8vD1zHcE",
+    "group": "zQf8vD1zHcE",
+    "start": 0.0,
+    "end": 3.9
+  },
+  "figure_skating_01": {
+    "label": "Figure_Skating",
+    "url": "https://youtube.com/shorts/WmPyAInXDMU",
+    "group": "WmPyAInXDMU",
+    "start": 0.0,
+    "end": 5.2
+  },
+  "figure_skating_02": {
+    "label": "Figure_Skating",
+    "url": "https://youtube.com/shorts/ZiqItR2vkV4",
+    "group": "ZiqItR2vkV4",
+    "start": 0.0,
+    "end": 6.5
+  },
+  "figure_skating_03": {
+    "label": "Figure_Skating",
+    "url": "https://youtube.com/shorts/ixA5CF6gm9I",
+    "group": "ixA5CF6gm9I",
+    "start": 0.0,
+    "end": 5.8
+  },
+  "figure_skating_04": {
+    "label": "Figure_Skating",
+    "url": "https://youtube.com/shorts/_fV7Ot-PKqM",
+    "group": "_fV7Ot-PKqM",
+    "start": 0.0,
+    "end": 3.9
+  },
+  "figure_skating_05": {
+    "label": "Figure_Skating",
+    "url": "https://youtube.com/shorts/9XLLAsK8wR8",
+    "group": "9XLLAsK8wR8",
+    "start": 0.0,
+    "end": 8.8
+  },
+  "figure_skating_06": {
+    "label": "Figure_Skating",
+    "url": "https://youtube.com/shorts/p0tCFvhg85s",
+    "group": "p0tCFvhg85s",
+    "start": 0.0,
+    "end": 4.8
+  },
+  "Curling_01": {
+    "label": "Curling",
+    "url": "https://youtu.be/xoxGOcfri2w",
+    "group": "xoxGOcfri2w",
+    "start": 0.9,
+    "end": 12.6
+  },
+  "Curling_02": {
+    "label": "Curling",
+    "url": "https://youtu.be/p8W3qyto3oY",
+    "group": "p8W3qyto3oY",
+    "start": 1.1,
+    "end": 4.0
+  },
+  "Curling_03": {
+    "label": "Curling",
+    "url": "https://youtu.be/p8W3qyto3oY",
+    "group": "p8W3qyto3oY",
+    "start": 0.0,
+    "end": 3.5
+  },
+  "Curling_04": {
+    "label": "Curling",
+    "url": "https://youtube.com/shorts/V7znX_ftA_0",
+    "group": "V7znX_ftA_0",
+    "start": 0.8,
+    "end": 6.7
+  },
+  "Curling_05": {
+    "label": "Curling",
+    "url": "https://youtu.be/2_GLOiET7AA",
+    "group": "2_GLOiET7AA",
+    "start": 1.1,
+    "end": 4.5
+  },
+  "Curling_06": {
+    "label": "Curling",
+    "url": "https://youtu.be/y8OQkNk8WpY",
+    "group": "y8OQkNk8WpY",
+    "start": 0.0,
+    "end": 9.4
+  },
+  "Ice_Hockey_01": {
+    "label": "Ice_Hockey",
+    "url": "https://youtube.com/shorts/K8WxdMflLWM",
+    "group": "K8WxdMflLWM",
+    "start": 0.0,
+    "end": 8.9
+  },
+  "Ice_Hockey_02": {
+    "label": "Ice_Hockey",
+    "url": "https://youtube.com/shorts/IozFS_YuqPc",
+    "group": "IozFS_YuqPc",
+    "start": 0.0,
+    "end": 12.1
+  },
+  "Ice_Hockey_03": {
+    "label": "Ice_Hockey",
+    "url": "https://youtube.com/shorts/pCYN-DfMIDk",
+    "group": "pCYN-DfMIDk",
+    "start": 0.0,
+    "end": 5.3
+  },
+  "Ice_Hockey_04": {
+    "label": "Ice_Hockey",
+    "url": "https://youtu.be/aY9pflvaKZw",
+    "group": "aY9pflvaKZw",
+    "start": 0.0,
+    "end": 7.3
+  },
+  "Ice_Hockey_05": {
+    "label": "Ice_Hockey",
+    "url": "https://youtu.be/fXMDubfvoQE",
+    "group": "fXMDubfvoQE",
+    "start": 0.0,
+    "end": 12.1
+  },
+  "Ice_Hockey_06": {
+    "label": "Ice_Hockey",
+    "url": "https://youtube.com/shorts/ghh9ZPKiXEo",
+    "group": "ghh9ZPKiXEo",
+    "start": 0.0,
+    "end": 5.8
+  },
+  "Cross_Country_Skiing_01": {
+    "label": "Cross_Country_Skiing",
+    "url": "https://youtube.com/shorts/iXzLOGaBEyU",
+    "group": "iXzLOGaBEyU",
+    "start": 0.0,
+    "end": 8.4
+  },
+  "Cross_Country_Skiing_02": {
+    "label": "Cross_Country_Skiing",
+    "url": "https://youtube.com/shorts/UY1vebt6PJg",
+    "group": "UY1vebt6PJg",
+    "start": 0.0,
+    "end": 8.5
+  },
+  "Cross_Country_Skiing_03": {
+    "label": "Cross_Country_Skiing",
+    "url": "https://youtube.com/shorts/Kpq4tRoW82I",
+    "group": "Kpq4tRoW82I",
+    "start": 0.0,
+    "end": 8.7
+  },
+  "Cross_Country_Skiing_04": {
+    "label": "Cross_Country_Skiing",
+    "url": "https://youtube.com/shorts/k4t5VJ0gwNs",
+    "group": "k4t5VJ0gwNs",
+    "start": 0.0,
+    "end": 3.5
+  },
+  "Cross_Country_Skiing_05": {
+    "label": "Cross_Country_Skiing",
+    "url": "https://youtube.com/shorts/k4t5VJ0gwNs",
+    "group": "k4t5VJ0gwNs",
+    "start": 0.0,
+    "end": 3.9
+  },
+  "Cross_Country_Skiing_06": {
+    "label": "Cross_Country_Skiing",
+    "url": "https://youtube.com/shorts/ppD9Lpa_U7A",
+    "group": "ppD9Lpa_U7A",
+    "start": 3.8,
+    "end": 7.0
+  },
+  "ski_jumping_07": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/acbLNSK10k8",
+    "group": "acbLNSK10k8",
+    "start": 0.9,
+    "end": 3.9
+  },
+  "ski_jumping_08": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/-hBHoEdjofw",
+    "group": "-hBHoEdjofw",
+    "start": 2.0,
+    "end": 9.8
+  },
+  "ski_jumping_09": {
+    "label": "Ski_Jumping",
+    "url": "https://youtu.be/RHNPxhpH6qM",
+    "group": "RHNPxhpH6qM",
+    "start": 4.8,
+    "end": 7.5
+  }
+}

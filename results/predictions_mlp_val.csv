@@ -1,0 +1,11 @@
+video,true,pred,confidence,windows,window_acc
+Alpine_Skiing_03,Alpine_Skiing,Alpine_Skiing,0.995,7,1.0
+Cross_Country_Skiing_01,Cross_Country_Skiing,Cross_Country_Skiing,0.591,15,0.667
+Curling_02,Curling,Speed_Skating,0.748,4,0.0
+Curling_03,Curling,Curling,0.724,6,0.833
+figure_skating_06,Figure_Skating,Figure_Skating,0.771,8,0.875
+Ice_Hockey_03,Ice_Hockey,Ice_Hockey,1.0,9,1.0
+ski_jumping_01,Ski_Jumping,Ski_Jumping,0.502,2,0.5
+ski_jumping_03,Ski_Jumping,Ski_Jumping,0.504,4,0.5
+Snowboarding_01,Snowboarding,Snowboarding,0.498,13,0.538
+Speed_Skating_02,Speed_Skating,Speed_Skating,0.961,16,1.0

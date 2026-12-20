@@ -1,0 +1,11 @@
+# Python 3.10
+numpy==1.26.4
+pandas==2.3.3
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.9
+torch==2.8.0
+matplotlib==3.10.9
+pillow==12.3.0
+viser==1.1.1
+cairocffi==1.7.1

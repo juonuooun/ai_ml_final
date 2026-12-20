@@ -1,0 +1,19 @@
+# 원본 영상과 데모 영상은 올리지 않음 (개인정보·저작권). 키포인트만 올림
+data/raw_videos/
+data/test_videos/
+*.mp4
+*.mov
+*.MOV
+results/demo/
+
+# 스크립트로 다시 만드는 파일
+data/processed/
+data/processed_test/
+data/dataset/
+
+# 작업용
+_to_delete/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/

@@ -1,0 +1,17 @@
+name,start,end
+Alpine_Skiing_test_01,0.5,6.5
+Alpine_Skiing_test_02,0.5,7.0
+Cross_Country_Skiing_test_01,0.5,11.0
+Cross_Country_Skiing_test_02,1.0,8.0
+Curling_test_01,0.5,9.5
+Curling_test_02,1.0,8.5
+Figure_Skating_test_01,0.5,7.0
+Figure_Skating_test_02,0.5,9.5
+Ice_Hockey_test_01,0.5,6.5
+Ice_Hockey_test_02,1.0,6.5
+Ski_Jumping_test_01,0.5,6.0
+Ski_Jumping_test_02,2.0,5.5
+Snowboarding_test_01,0.5,6.0
+Snowboarding_test_02,0.5,9.5
+Speed_Skating_test_01,0.5,13.0
+Speed_Skating_test_02,0.5,9.5

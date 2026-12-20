@@ -1,0 +1,18 @@
+{
+  "model": "mlp",
+  "split": "test",
+  "windows": 277,
+  "videos": 16,
+  "window_acc": 0.177,
+  "video_acc": 0.25,
+  "per_class_window_acc": {
+    "Alpine_Skiing": 0.0,
+    "Cross_Country_Skiing": 0.0,
+    "Curling": 0.0,
+    "Figure_Skating": 0.829,
+    "Ice_Hockey": 0.0,
+    "Ski_Jumping": 0.269,
+    "Snowboarding": 0.394,
+    "Speed_Skating": 0.0
+  }
+}
